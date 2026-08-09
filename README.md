@@ -1,11 +1,6 @@
 # 🗺️ BKMAP - Student Housing Map
 
 <p align="center">
-  <img width="1920" height="1004" alt="image" src="https://github.com/user-attachments/assets/97a1575e-27bb-4e38-ad3a-b2074d95b5b2" />
-
-</p>
-
-<p align="center">
 An interactive housing platform that helps university students discover rental rooms through an interactive map, smart search, and location-based recommendations.
 </p>
 
@@ -30,30 +25,27 @@ An interactive housing platform that helps university students discover rental r
 
 ---
 
-# ✨ Features
+## ✨ Key Features
 
-### 🧑 For Students
+### 🧑‍🎓 Students
+- 🔍 Search rooms by location, price, and amenities
+- 🗺️ Explore rental rooms on an interactive map
+- 📍 Calculate distance from rooms to DUT
+- 🏠 View room details and images
+- ❤️ Save favorite rooms
+- 🔎 Filter and sort room listings
 
-- Search rental rooms by location, price, and amenities
-- Interactive map with nearby room markers
-- Display distance from each room to Da Nang University of Science and Technology (DUT)
-- View detailed room information and images
-- Save favorite rooms
-- Smart room filtering
+### 🏠 Landlords
+- 📝 Create and manage rental listings
+- 📸 Upload room images
+- ✏️ Edit or delete listings
+- 📊 Manage room availability
 
-### 🏠 For Landlords
-
-- Register and manage rental listings
-- Upload room images
-- Edit or remove listings
-- Manage room availability
-
-### 🛡️ For Administrators
-
-- Manage users
-- Moderate room listings
-- Review reported content
-- System management dashboard
+### 🛡️ Administrators
+- 👥 Manage users
+- ✅ Moderate room listings
+- 🚨 Review reported content
+- 📊 Manage the system
 
 ---
 
@@ -159,166 +151,6 @@ Production
 - Automatic HTTPS (SSL)
 - Redis
 - PostgreSQL
-
----
-
-# 📂 Project Structure
-
-```
-BKMAP
-│
-├── frontend/
-│   ├── src/
-│   ├── public/
-│   └── ...
-│
-├── backend/
-│   ├── prisma/
-│   ├── src/
-│   └── ...
-│
-├── docs/
-│   └── images/
-│
-├── docker-compose.yml
-├── README.md
-└── .github/
-    └── workflows/
-```
-
----
-
-# 💻 Local Development
-
-## Prerequisites
-
-Before running the project locally, install:
-
-- Node.js (>=18)
-- PostgreSQL
-- Redis (Optional)
-- Git
-
----
-
-## Backend
-
-```bash
-cd backend
-npm install
-```
-
-Create **backend/.env**
-
-```env
-PORT=3000
-DATABASE_URL="postgresql://<user>:<password>@localhost:5432/bkmap_db"
-
-ACCESS_JWT_SECRET=your_access_secret
-
-REFRESH_JWT_SECRET=your_refresh_secret
-
-NODE_ENV=development
-
-FRONTEND_URL=http://localhost:5173
-
-REDIS_HOST=localhost
-```
-
-Initialize Prisma
-
-```bash
-npx prisma db push
-```
-
-Run backend
-
-```bash
-npm run dev
-```
-
----
-
-## Frontend
-
-```bash
-cd frontend
-npm install
-```
-
-Create **frontend/.env**
-
-```env
-VITE_API_URL=http://localhost:3000/api
-
-VITE_SUPABASE_URL=https://your-project.supabase.co
-
-VITE_SUPABASE_ANON_KEY=your-anon-key
-```
-
-Run
-
-```bash
-npm run dev
-```
-
-Visit
-
-```
-http://localhost:5173
-```
-
----
-
-# 🤝 Git Workflow
-
-### Update Local Repository
-
-```bash
-git checkout master
-git pull origin master
-```
-
-### Create a Feature Branch
-
-```bash
-git checkout -b feat/search-room
-```
-
-### Commit
-
-```bash
-git add .
-git commit -m "feat: add room search by price"
-```
-
-Commit prefixes
-
-| Prefix | Description |
-|----------|-------------|
-| feat | New feature |
-| fix | Bug fix |
-| refactor | Code improvement |
-| docs | Documentation |
-| chore | Maintenance |
-| style | Code formatting |
-
-### Push
-
-```bash
-git push origin feat/search-room
-```
-
-Create a Pull Request and request code review before merging.
-
----
-
-# 👨‍💻 Contributors
-
-| Name | Role |
-|------|------|
-| Your Name | Full Stack Developer |
-| Team Members | Contributors |
 
 ---
 
