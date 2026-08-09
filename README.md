@@ -160,4 +160,3 @@ This project was developed for educational purposes at Da Nang University of Sci
 
 ---
 
-## ⭐ If you find this project useful, don't forget to give it a star!
